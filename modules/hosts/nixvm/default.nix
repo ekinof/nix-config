@@ -26,6 +26,7 @@ in {
         home-manager.users.ekinof = {
           imports = [
             hm.ekinof
+            hm.ai
             hm.internet
             hm.cli-tooling
             hm.communication
