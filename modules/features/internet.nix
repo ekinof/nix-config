@@ -26,6 +26,7 @@
     home.packages = [
       inputs.helium.packages.${pkgs.stdenv.hostPlatform.system}.default
       pkgs.deluge   # client BitTorrent
+      pkgs.proton-vpn
     ];
   };
 }

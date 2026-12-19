@@ -232,6 +232,26 @@
         "type": "github"
       }
     },
+    "proton-drive-sync": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796774671,
+        "narHash": "sha256-cnojVkQO9Ep3GRatG1sfzBcqG/CQd7emEoLkdk6LSh4=",
+        "owner": "Christopher2K",
+        "repo": "proton-drive-sync-linux",
+        "rev": "a91299a2e6c46ef3ff93917d0b668277b231d537",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Christopher2K",
+        "repo": "proton-drive-sync-linux",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
         "catppuccin": "catppuccin",
@@ -241,7 +261,8 @@
         "helium": "helium",
         "home-manager": "home-manager",
         "import-tree": "import-tree",
-        "nixpkgs": "nixpkgs"
+        "nixpkgs": "nixpkgs",
+        "proton-drive-sync": "proton-drive-sync"
       }
     },
     "systems": {

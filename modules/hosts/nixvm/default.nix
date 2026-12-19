@@ -28,12 +28,15 @@ in {
             hm.ekinof
             hm.internet
             hm.cli-tooling
+            hm.communication
             hm.desktop
             hm.gaming
             hm.git
             hm.gnome-apps
             hm.multimedia
+            hm.office
             hm.security
+            hm.storage
             hm.terminal
             hm.theme
           ];
