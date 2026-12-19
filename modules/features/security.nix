@@ -13,7 +13,7 @@
     systemd.user.services.proton-pass-ssh-agent = {
       Unit = { Description = "Proton Pass SSH agent"; After = [ "default.target" ]; };
       Service = {
-        ExecStart = "${pkgs.proton-pass-cli}/bin/pass-cli ssh-agent start";
+        ExecStart = "${pkgs.proton-pass-cli}/bin/pass-cli ssh-agent start --vault-name Personal";
         Restart = "on-failure";
         RestartSec = "5s";
       };
