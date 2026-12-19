@@ -3,11 +3,15 @@
     # navigateur principal
     programs.firefox = {
       enable = true;
+      # thème officiel Catppuccin Mocha Mauve, installé depuis addons.mozilla.org
+      policies.ExtensionSettings."{76aabc99-c1a8-4c1e-832b-d4f2941d5a7a}" = {
+        installation_mode = "force_installed";
+        install_url = "https://addons.mozilla.org/firefox/downloads/latest/catppuccin-mocha-mauve-git/latest.xpi";
+      };
       profiles.default = {
         id = 0;
         isDefault = true;   # aussi thémé Catppuccin par theme.nix
-        # Catppuccin règle des extensions : Nix devient seul maître de leurs réglages
-        extensions.force = true;
+        settings."extensions.activeThemeID" = "{76aabc99-c1a8-4c1e-832b-d4f2941d5a7a}";
       };
     };
 

@@ -17,6 +17,7 @@ in {
     catppuccin = ctp // {
       cursors.enable = true;
       gtk.icon.enable = true;
+      firefox.enable = false;
     };
     home.pointerCursor.enable = true;
     xdg.configFile."dms/custom-themes/catppuccin.json".source =
