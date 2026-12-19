@@ -27,6 +27,7 @@ in {
             hm.ekinof
             hm.browser
             hm.cli-tooling
+            hm.desktop
             hm.git
             hm.gnome-apps
             hm.media
