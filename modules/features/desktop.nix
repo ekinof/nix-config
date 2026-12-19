@@ -14,5 +14,8 @@
     # ~/.config/niri -> ~/nix-config/assets/niri (lien modifiable, hors du store)
     xdg.configFile."niri".source = config.lib.file.mkOutOfStoreSymlink
       "${config.home.homeDirectory}/nix-config/assets/niri";
+
+    home.file."Pictures/Wallpapers".source = config.lib.file.mkOutOfStoreSymlink
+      "${config.home.homeDirectory}/nix-config/assets/wallpapers";
   };
 }
