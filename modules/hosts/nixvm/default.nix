@@ -13,6 +13,7 @@ in {
       nixos.desktop
       nixos.ide
       nixos.docker
+      nixos.gaming
       nixos.gnome-apps
       nixos.security
       nixos.terminal
@@ -28,6 +29,7 @@ in {
             hm.internet
             hm.cli-tooling
             hm.desktop
+            hm.gaming
             hm.git
             hm.gnome-apps
             hm.multimedia
