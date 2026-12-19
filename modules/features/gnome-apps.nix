@@ -9,7 +9,7 @@
   flake.modules.homeManager.gnome-apps = { pkgs, ... }: {
     home.packages = with pkgs; [
       nautilus file-roller gnome-calculator gnome-disk-utility
-      gnome-text-editor loupe evince
+      gnome-text-editor loupe evince mission-center
     ];
   };
 }

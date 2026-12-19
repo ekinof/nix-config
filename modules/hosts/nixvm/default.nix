@@ -13,6 +13,7 @@ in {
       nixos.desktop
       nixos.ide
       nixos.docker
+      nixos.gaming
       nixos.gnome-apps
       nixos.security
       nixos.terminal
@@ -25,12 +26,18 @@ in {
         home-manager.users.ekinof = {
           imports = [
             hm.ekinof
-            hm.browser
+            hm.ai
+            hm.internet
             hm.cli-tooling
+            hm.communication
+            hm.desktop
+            hm.gaming
             hm.git
             hm.gnome-apps
-            hm.media
+            hm.multimedia
+            hm.office
             hm.security
+            hm.storage
             hm.terminal
             hm.theme
           ];

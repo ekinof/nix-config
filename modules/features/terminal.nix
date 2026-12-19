@@ -7,6 +7,7 @@
       enable = true;
       autosuggestion.enable = true;
       syntaxHighlighting.enable = true;
+      setOptions = [ "INTERACTIVE_COMMENTS" ];   # autorise les # commentaires au clavier
     };
     programs.starship.enable = true;
     programs.ghostty = {
