@@ -25,12 +25,12 @@ in {
         home-manager.users.ekinof = {
           imports = [
             hm.ekinof
-            hm.browser
+            hm.internet
             hm.cli-tooling
             hm.desktop
             hm.git
             hm.gnome-apps
-            hm.media
+            hm.multimedia
             hm.security
             hm.terminal
             hm.theme
